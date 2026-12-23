@@ -2,7 +2,7 @@
 
 A neural network written with NumPy only: forward pass, backward pass and gradient descent, with layers of 2, 20, 7, 5 and 1 units. It is trained on the synthetic `make_moons` data.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ![Saved output of the notebook](output.png)
 
