@@ -4,15 +4,26 @@ A neural network written with NumPy only: forward pass, backward pass and gradie
 
 **More:** https://m-abdullah-ab.vercel.app/notebooks
 
-![Saved output of the notebook](output.png)
+![Cost over training, from the saved run](output.png)
+
+Saved run (10,000 iterations, learning rate 0.3, Xavier initialisation, `random_state=1`): final cost **0.0001**, training accuracy **1.000**. This is accuracy on the training data only; there is no test set.
 
 ## Run it
 
 ```sh
-pip install numpy scikit-learn matplotlib jupyter
+pip install -r requirements.txt jupyter
 jupyter notebook Deep_Learning_Model.ipynb
 ```
 
+## Tests
+
+```sh
+pip install pytest
+pytest
+```
+
+Tested: forward shapes, gradients against numerical ones, and that the network learns. CI also runs the whole notebook.
+
 ## Limits
 
-- No accuracy is printed, only the cost curve.
+- Synthetic data with little noise, so a high training accuracy says nothing about new data.
